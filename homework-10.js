@@ -1,23 +1,23 @@
 import { cardsData } from "./cards-data.js";
-const template = document.querySelector('#cards__template');
+const template = document.querySelector('.cards__template');
 const container = document.querySelector('.products');
 
-let count;
-function checkCount() {
-    const userText = prompt('Введите число от 1 до 5');
-    const text = Number(userText);
-    if (isNaN(text)) {
-        alert('Вы ввели букву. Повторите еще раз');
-        return checkCount();
-    } else if (text < 1 || text > 5) {
-        alert('Введите строго число от 1 до 5');
-        return checkCount();
-    } 
-    count = text;
-    return text;
-}
-console.log(checkCount())
-console.log(count);
+let count = 5;
+// function checkCount() {
+//     const userText = prompt('Введите число от 1 до 5');
+//     const text = Number(userText);
+//     if (isNaN(text)) {
+//         alert('Вы ввели букву. Повторите еще раз');
+//         return checkCount();
+//     } else if (text < 1 || text > 5) {
+//         alert('Введите строго число от 1 до 5');
+//         return checkCount();
+//     } 
+//     count = text;
+//     return text;
+// }
+// console.log(checkCount())
+// console.log(count);
 
 const products = cardsData.map((card) => {
     const copyTemplate = template.content.cloneNode(true);
