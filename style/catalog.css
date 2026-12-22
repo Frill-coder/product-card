@@ -1,10 +1,27 @@
+*,
+*::before,
+*::after {
+   box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+}
 .catalog__container{
     background-image: url(../images/bg_1.png);
     background-repeat: no-repeat;
     background-position: 0 0;
     padding-top: 170px;
+    padding-bottom: 60px;
+    width: 100%;
+    margin: auto;
+    background-color: #dedddd;
+    padding-left: 35px;
 }
 
-.catalog__title{
-    margin-bottom: 110px;
+
+.catalog {
+    background: #848282;
+    font-family: "Montserrat", sans-serif;
+    color: #515076;
 }

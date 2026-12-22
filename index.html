@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="style/title.css" />
     <link rel="stylesheet" href="style/products.css" />
     <link rel="stylesheet" href="style/catalog.css" />
-    <link rel="stylesheet" href="style/container.css" />
+    <link rel="stylesheet" href="style/footer.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,7 +21,7 @@
   </head>
 
   <body>
-    <button id="change-color-first-card-button">
+    <!-- <button id="change-color-first-card-button">
       Сменить цвет первой карточки
     </button>
     <button id="change-color-all-cards-button">
@@ -31,13 +31,13 @@
     <button id="output-console-log-button">
       Вывести сообщение в консоль лог
     </button>
-    <button class="change-color-button active--button">СМЕНИ МОЙ ЦВЕТ</button>
+    <button class="change-color-button active--button">СМЕНИ МОЙ ЦВЕТ</button> -->
     <main class="catalog">
       <div class="container catalog__container">
+        <!-- <img class="background-image" src="/images/bg_1.png" alt="" /> -->
         <h1 class="catalog__title title">Выбери свой продукт</h1>
-
         <ul class="products clear-list">
-          <template id="cards__template">
+          <template class="cards__template">
             <li class="products__item card">
               <img class="card__image" src="" alt="" />
               <span class="card__category"></span>
@@ -59,9 +59,150 @@
           </template>
         </ul>
       </div>
+
+      <footer class="footer">
+        <div class="footer__container">
+          <div class="block">
+            <h3 class="footer__title">Product Cards</h3>
+            <p class="footer__description">
+              У нас самые лучшие продукты для кожи!
+            </p>
+            <img
+              class="vector"
+              src="/images/vectorTG.png"
+              alt="Логотип Телеграмм"
+            />
+            <img
+              class="vector"
+              src="/images/vectorWK.jpg"
+              alt="Логотип ВКонтакте"
+            />
+          </div>
+          <div class="block">
+            <p class="form__getSub">Подпишись на наши акции:</p>
+            <form class="form__subscribe" action="" method="get">
+              <label class="visually-hidden" for="email">Email</label>
+              <input
+                class="footer__input"
+                id="email"
+                type="email"
+                name="email"
+                placeholder="Введите email..."
+                required
+              />
+              <button class="footer__button form__subscribe" type="submit">
+                Подписаться
+              </button>
+            </form>
+            <button class="registration-button">Регистрация</button>
+          </div>
+          <div class="block">
+            <p class="footer__nav">Быстрые ссылки</p>
+            <nav>
+              <ul class="footer__compound">
+                <li class="footer__list">
+                  <a class="custom-link" href="#">Главная</a>
+                </li>
+                <li class="footer__list">
+                  <a class="custom-link" href="#">Магазин</a>
+                </li>
+                <li class="footer__list">
+                  <a class="custom-link" href="#">Контакты</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <div class="block">
+          <!-- <img src="/images/line17.png" alt="" /> -->
+          <span class="footer__reserv"
+            >www.product-cards.com©all right reserve</span
+          >
+        </div>
+      </footer>
     </main>
+    <div class="overlay"></div>
+    <div class="modal">
+      <button class="modal-close">X</button>
+      <h2 class="modal__title">Выполните регистрацию</h2>
+      <form class="modal__form" action="" method="get" novalidate>
+        <div class="block-modal">
+          <label for="firstName">Введите имя</label>
+          <input
+            class="modal__input"
+            id="firstName"
+            name="userName"
+            placeholder="имя"
+            minlength="3"
+            required
+          />
+        </div>
+        <div class="block-modal">
+          <label for="lastName">Введите фамилию</label>
+          <input
+            class="modal__input"
+            id="lastName"
+            name="surName"
+            placeholder="фамилия"
+            minlength="4"
+            required
+          />
+        </div>
+        <div class="block-modal">
+          <label for="login">Введите логин</label>
+          <input
+            class="modal__input"
+            id="login"
+            name="login"
+            placeholder="логин"
+            type="text"
+            required
+          />
+        </div>
+        <div class="block-modal">
+          <label for="dob">Введите дату рождения</label>
+          <input
+            class="modal__input"
+            id="dob"
+            name="dob"
+            placeholder="дата рождения"
+            type="date"
+            minlength="4"
+            required
+          />
+        </div>
+        <div class="block-modal">
+          <label for="password">Введите пароль</label>
+          <input
+            class="modal__input"
+            id="password"
+            name="password"
+            placeholder="пароль"
+            type="password"
+            minlength="8"
+            required
+          />
+        </div>
+        <div class="block-modal">
+          <label for="passwordConfirm">Повторите пароль</label>
+          <input
+            class="modal__input"
+            id="passwordConfirm"
+            name="passwordConfirm"
+            placeholder="повторите пароль"
+            type="password"
+            minlength="8"
+            required
+          />
+        </div>
+        <button class="modal__registration-button" type="submit">
+          Регистрация
+        </button>
+      </form>
+    </div>
     <script src="main.js"></script>
     <script src="homework-10.js" type="module"></script>
+    <script src="homework-11.js" type="module"></script>
     <script src="cards-data.js" type="module"></script>
   </body>
 </html>
